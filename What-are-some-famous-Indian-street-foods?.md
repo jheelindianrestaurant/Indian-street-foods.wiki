@@ -7,6 +7,7 @@ Chaat, a popular street food in India, is a delightful medley of flavours and te
 
 ### Types of Chaat that Wow the Taste Buds
 **Pani Puri/Golgappa:** Known by different names in various regions, Pani Puri involves hollow, crispy puris filled with a mixture of spiced tamarind water, potatoes, and chickpeas.
+
 **Bhel Puri:** A Mumbai favourite, Bhel Puri combines puffed rice, sev (crispy noodles), chopped vegetables, and a zesty tamarind chutney.
 Aloo Tikki Chaat: This variant features mashed potato patties (aloo tikki) topped with chutneys, yoghourt, and spices.
 Vada Pav: The Indian Burger Sensation
@@ -27,6 +28,7 @@ While the classic potato filling remains a favourite, variations include minced 
 ### Pav Bhaji: A Spicy Melange of Vegetables
 **The Mumbai Street Food Staple - Pav Bhaji**
 Pav Bhaji is a popular street food originating from the streets of Mumbai. It consists of a spicy vegetable curry (bhaji) served with buttered and toasted pav. The bhaji is a flavourful mix of mashed vegetables like potatoes, peas, and tomatoes, infused with a blend of aromatic spices.
+
 **The Making of Pav Bhaji Magic**
 Street vendors skillfully prepare pav bhaji on large flat griddles, mashing and mixing the vegetables with spices until they reach a perfect consistency. Served hot, the dish is garnished with chopped onions, cilantro, and a dollop of butter, providing a satisfying and indulgent experience.
 
